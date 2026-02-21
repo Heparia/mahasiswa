@@ -1,0 +1,30 @@
+:root {
+    --warna1: #7467b1;
+    --warna2: #c1c8db;
+    --warna3: #5984c5;
+    --warna4: #f0b3c5;
+    --bg-primary: #7467b1;
+}
+
+.bg-gradient-purple-blue {
+    background: linear-gradient(135deg, #7467b1, #5984c5);
+    color: white;
+}
+
+.card-transparent {
+    background: rgba(255, 255, 255, 0.521);
+    backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.596);
+}
+
+.btn-primary {
+    background-color: var(--warna2);
+    border-color: var(--warna2);
+    color: black;
+}
+
+.btn-warning {
+    background-color: var(--warna3);
+    border-color: var(--warna3);
+    color: white;
+}
